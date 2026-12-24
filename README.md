@@ -1,2 +1,2 @@
 # Pair-Extraordinaire
-- A collaborative GitHub project
+- A collaborative GitHub project v2
